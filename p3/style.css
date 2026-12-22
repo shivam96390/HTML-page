@@ -1,0 +1,181 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #eef2ff;
+    padding: 30px 15px;
+}
+
+header {
+    text-align: center;
+    margin: 20px;
+}
+
+header h1 {
+    color: #172554;
+    font-size: 35px;
+    margin-bottom: 10px;
+}
+
+/* Billing Toggle */
+
+.billing {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 15px;
+    margin: 35px;
+}
+
+.switch {
+    position: relative;
+    width: 55px;
+    height: 28px;
+}
+
+.switch input {
+    display: none;
+}
+
+.slider {
+    position: absolute;
+    inset: 0;
+    background: #999;
+    border-radius: 30px;
+    cursor: pointer;
+    transition: 0.4s;
+}
+
+.slider::before {
+    content: "";
+    position: absolute;
+    width: 20px;
+    height: 20px;
+    left: 4px;
+    bottom: 4px;
+    background: white;
+    border-radius: 50%;
+    transition: 0.4s;
+}
+
+.switch input:checked + .slider {
+    background: #2563eb;
+}
+
+.switch input:checked + .slider::before {
+    transform: translateX(27px);
+}
+
+/* Pricing Cards */
+
+.container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 25px;
+    flex-wrap: wrap;
+}
+
+.card {
+    position: relative;
+    width: 280px;
+    background: white;
+    padding: 35px 20px;
+    text-align: center;
+    border-radius: 12px;
+    box-shadow: 0 5px 15px #0002;
+    overflow: hidden;
+
+    transition: 0.4s;
+}
+
+/* Hover Effect */
+
+.card:hover {
+    transform: translateY(-12px) scale(1.03);
+    box-shadow: 0 12px 25px #0003;
+}
+
+.card h2 {
+    color: #172554;
+    margin-bottom: 15px;
+}
+
+.price {
+    color: #2563eb;
+    font-size: 35px;
+    margin: 15px;
+}
+
+.duration {
+    color: gray;
+}
+
+.card ul {
+    list-style: none;
+    margin: 25px 0;
+}
+
+.card li {
+    padding: 12px;
+    border-bottom: 1px solid #ddd;
+}
+
+/* Button */
+
+button {
+    background: #2563eb;
+    color: white;
+    border: none;
+    padding: 12px 25px;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    background: #172554;
+    transform: scale(1.08);
+}
+
+/* Badge Ribbon */
+
+.ribbon {
+    position: absolute;
+    top: 17px;
+    right: -32px;
+    width: 125px;
+    padding: 7px;
+    color: white;
+    background: orange;
+    font-size: 11px;
+    font-weight: bold;
+    transform: rotate(45deg);
+}
+
+.best .ribbon {
+    background: #16a34a;
+}
+
+/* Responsive Design */
+
+@media (max-width: 600px) {
+
+    .container {
+        flex-direction: column;
+    }
+
+    .card {
+        width: 100%;
+        max-width: 320px;
+    }
+
+    header h1 {
+        font-size: 27px;
+    }
+}

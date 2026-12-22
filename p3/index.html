@@ -1,0 +1,84 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pricing Plan</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>Choose Your Plan</h1>
+        <p>Simple pricing for everyone</p>
+    </header>
+
+    <div class="billing">
+        <span>Monthly</span>
+
+        <label class="switch">
+            <input type="checkbox" id="billingToggle">
+            <span class="slider"></span>
+        </label>
+
+        <span>Yearly</span>
+    </div>
+
+    <main class="container">
+
+        <!-- Basic Plan -->
+        <div class="card">
+            <h2>Basic</h2>
+            <h1 class="price" data-month="199" data-year="1999">₹199</h1>
+            <p class="duration">Per Month</p>
+
+            <ul>
+                <li>5 Projects</li>
+                <li>10 GB Storage</li>
+                <li>Basic Support</li>
+            </ul>
+
+            <button>Choose Plan</button>
+        </div>
+
+        <!-- Pro Plan -->
+        <div class="card popular">
+            <div class="ribbon">POPULAR</div>
+
+            <h2>Pro</h2>
+            <h1 class="price" data-month="499" data-year="4999">₹499</h1>
+            <p class="duration">Per Month</p>
+
+            <ul>
+                <li>Unlimited Projects</li>
+                <li>50 GB Storage</li>
+                <li>Priority Support</li>
+            </ul>
+
+            <button>Choose Plan</button>
+        </div>
+
+        <!-- Premium Plan -->
+        <div class="card best">
+            <div class="ribbon">BEST VALUE</div>
+
+            <h2>Premium</h2>
+            <h1 class="price" data-month="999" data-year="9999">₹999</h1>
+            <p class="duration">Per Month</p>
+
+            <ul>
+                <li>Unlimited Projects</li>
+                <li>Unlimited Storage</li>
+                <li>24/7 Support</li>
+            </ul>
+
+            <button>Choose Plan</button>
+        </div>
+
+    </main>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
